@@ -1,21 +1,21 @@
+<!-- ===================== HEADER ===================== -->
+
 <div align="center">
 
-# Foysal Mahbub
-
-**AI Automation Engineer · Python Developer · Web Scraping Specialist**
-
-📍 Bangladesh · 5+ Years of Experience
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090979,50:302b63,100:00d4ff&text=FOYSAL%20MAHBUB&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=AI%20AUTOMATION%20%7C%20PYTHON%20DEVELOPER%20%7C%20WEB%20SCRAPING&descAlignY=65&descSize=15" width="100%"/>
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Automation+Systems;Python+%7C+Web+Scraping+%7C+AI;Turning+Manual+Work+Into+Automation;Always+Learning+%26+Building" alt="Typing SVG"/>
+
+<br/><br/>
+
 <a href="https://github.com/foysal-mahbub-tech">
-  <img src="https://komarev.com/ghpvc/?username=foysal-mahbub-tech&label=Profile+Views&color=0e75b6&style=flat-square" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=foysal-mahbub-tech&label=PROFILE%20VIEWS&color=0891b2&style=for-the-badge" alt="Profile Views"/>
 </a>
+
 <a href="https://github.com/foysal-mahbub-tech?tab=followers">
-  <img src="https://img.shields.io/github/followers/foysal-mahbub-tech?label=Followers&style=flat-square&color=0e75b6" alt="Followers"/>
-</a>
-<a href="mailto:YOUR_EMAIL@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/github/followers/foysal-mahbub-tech?style=for-the-badge&color=0891b2&label=FOLLOWERS" alt="Followers"/>
 </a>
 
 </div>
@@ -26,24 +26,50 @@
 
 Hi, I'm **Foysal Mahbub**, an AI Automation Engineer and Python Web Scraping Specialist from Bangladesh.
 
-I build automated data extraction pipelines, intelligent workflows, and scalable business automations that eliminate repetitive manual work and turn raw data into structured, usable systems.
+I specialize in building automated data extraction systems, intelligent workflows, and scalable solutions that help businesses eliminate repetitive tasks and improve efficiency.
 
-- 🐍 **Web Scraping & Data Extraction:** 5+ years of hands-on Python experience
-- 🤖 **Workflow Automation:** End-to-end automation using **n8n**, **Make.com**, and **Google Sheets**
-- 🌐 **API Integration:** Connecting CRMs, spreadsheets, email systems, and third-party APIs
-- 📊 **Data Processing:** Large-scale collection, cleaning, and structured dataset delivery
-- 🌱 **Currently Exploring:** AI Agents & Agentic Workflows
+With approximately **5 years of experience in web scraping and data automation**, I enjoy solving complex data collection challenges and turning ideas into practical automation solutions.
+
+- 🐍 Python-based Web Scraping & Data Extraction
+- 🤖 AI Automation & Intelligent Workflows
+- ⚙️ Business Process Automation
+- 🌐 API Integration & Data Processing
+- 📊 Large-Scale Data Collection
+- 🌱 Exploring AI Agents & Agentic Workflows
 
 ---
 
 ## ⚡ Tech Stack & Tools
 
-| Category | Technologies & Platforms |
-| :--- | :--- |
-| **Core & Environment** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
-| **Web Scraping** | ![Requests](https://img.shields.io/badge/Requests-2C2C2C?style=flat-square) ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-3776AB?style=flat-square) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![lxml](https://img.shields.io/badge/lxml-0A7E8C?style=flat-square) |
-| **AI & Automation** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Make.com](https://img.shields.io/badge/Make.com-6D00CC?style=flat-square&logo=make&logoColor=white) ![AI Automation](https://img.shields.io/badge/AI%20Automation-7B61FF?style=flat-square) ![API Integration](https://img.shields.io/badge/API%20Integration-005571?style=flat-square) |
-| **Data & Spreadsheets** | ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![CSV](https://img.shields.io/badge/CSV-217346?style=flat-square) ![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white) |
+<div align="center">
+
+### Programming & Development
+
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode,linux&theme=dark" />
+
+### Web Scraping & Data Processing
+
+<img src="https://img.shields.io/badge/Requests-2C2C2C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BeautifulSoup-3776AB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/lxml-0A7E8C?style=for-the-badge" />
+
+### AI & Automation
+
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/AI_Automation-7B61FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/API_Integration-005571?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Workflow_Automation-FF6F61?style=for-the-badge" />
+
+### Data & File Formats
+
+<img src="https://img.shields.io/badge/CSV-217346?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
+
+</div>
 
 ---
 
@@ -54,21 +80,25 @@ I build automated data extraction pipelines, intelligent workflows, and scalable
 <td width="50%" valign="top">
 
 ### 🌐 Web Scraping
-- E-commerce & Product Data Extraction
-- Real Estate & Directory Listings
+
+- E-commerce Data Extraction
+- Real Estate Data Collection
 - Google Maps Lead Generation
-- Reviews, Ratings & Job Boards
-- Login-Based & Dynamic Website Scraping
+- Product Reviews & Ratings
+- Directory & Job Listings
+- Login-Based Website Scraping
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 AI & Workflow Automation
-- Custom **n8n** & **Make.com** Workflows
-- **Google Sheets** Automated Pipelines
-- Business Process & Outreach Automation
-- Multi-App API Integrations
-- AI-Powered Data Processing
+### 🤖 AI & Automation
+
+- AI-Powered Workflows
+- Business Process Automation
+- API Integrations
+- Automated Data Pipelines
+- Intelligent Data Processing
+- Repetitive Task Automation
 
 </td>
 </tr>
@@ -76,20 +106,24 @@ I build automated data extraction pipelines, intelligent workflows, and scalable
 <td width="50%" valign="top">
 
 ### 📊 Data Solutions
+
 - Large-Scale Data Collection
 - Data Cleaning & Deduplication
-- CSV, Excel, Google Sheets & JSON Processing
-- Image, Media & PDF Data Extraction
-- Ready-to-Use Structured Datasets
+- CSV / Excel / JSON Processing
+- Image & Media Extraction
+- PDF Data Extraction
+- Structured Dataset Preparation
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Current Focus
-- AI Agents & Agentic Workflows
-- Scalable Automation Architecture
-- Smarter Business Solutions
-- End-to-End Automated Systems
+### 🧠 Currently Exploring
+
+- AI Agents
+- Agentic Workflows
+- Advanced AI Automation
+- Intelligent Business Solutions
+- Scalable Automation Systems
 
 </td>
 </tr>
@@ -97,29 +131,82 @@ I build automated data extraction pipelines, intelligent workflows, and scalable
 
 ---
 
-## 💻 Development Philosophy
+## 💻 My Development Philosophy
 
 ```python
 class FoysalMahbub:
+
     def __init__(self):
         self.name = "Foysal Mahbub"
         self.role = "AI Automation Engineer"
-        self.stack = ["Python", "n8n", "Make.com", "Google Sheets"]
+        self.primary_language = "Python"
+
         self.specialties = [
             "Web Scraping",
             "Data Extraction",
             "AI Automation",
-            "Workflow Automation",
+            "Workflow Automation"
         ]
 
     def current_focus(self):
         return [
             "Building intelligent automation",
             "Exploring AI Agents",
-            "Turning manual work into scalable systems",
+            "Solving real-world problems",
+            "Creating scalable solutions"
         ]
 
 
-if __name__ == "__main__":
-    dev = FoysalMahbub()
-    print("Always learning. Always building.")
+developer = FoysalMahbub()
+print("Always learning. Always building.")
+```
+
+---
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/foysal-mahbub-tech">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=foysal-mahbub-tech&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
+</a>
+
+<a href="https://github.com/foysal-mahbub-tech">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=foysal-mahbub-tech&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</a>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=foysal-mahbub-tech&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always interested in connecting with developers, exploring new technologies, and collaborating on interesting projects.
+
+<br/>
+
+<a href="https://github.com/foysal-mahbub-tech">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<!-- Replace YOUR_LINKEDIN_URL with your actual LinkedIn profile URL -->
+
+<br/><br/>
+
+**💬 Let's build something useful together!**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,100:00d4ff&height=120&section=footer" width="100%"/>
+
+</div>
