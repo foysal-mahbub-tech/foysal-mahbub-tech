@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090979,50:302b63,100:00d4ff&text=FOYSAL%20MAHBUB&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=AI%20AUTOMATION%20%7C%20PYTHON%20DEVELOPER%20%7C%20WEB%20SCRAPING&descAlignY=65&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=2220&color=0:090979,50:302b63,100:00d4ff&text=FOYSAL%20MAHBUB&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=AI%20AUTOMATION%20%7C%20PYTHON%20DEVELOPER%20%7C%20WEB%20SCRAPING&descAlignY=65&descSize=15" width="100%"/>
 
 <br/>
 
