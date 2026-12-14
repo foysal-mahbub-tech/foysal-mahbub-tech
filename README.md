@@ -143,8 +143,7 @@ class FoysalMahbub:
 if __name__ == "__main__":
     dev = FoysalMahbub()
     print("Always learning. Always building.")
-
-
+```
 
 ---
 
